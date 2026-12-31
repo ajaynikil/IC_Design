@@ -1,0 +1,24 @@
+** sch_path: /home/ajay_nikil/IC_Design/CMOS_Inverter/cmos_inverter.sch
+**.subckt cmos_inverter Vout
+*.opin Vout
+M1 Vout Vin GND GND nmos w=5u l=0.18u m=1
+M2 Vout Vin Vdd Vdd pmos w=5u l=0.18u m=1
+V1 Vdd GND 1.8
+V2 Vin GND PULSE(0 1.8 0 1n 1n 5u 10u)
+**** begin user architecture code
+
+.model nmos NMOS (LEVEL=1 VTO=0.7 KP=120u LAMBDA=0.02)
+
+
+.model pmos PMOS (LEVEL=1 VTO=-0.7 KP=50u LAMBDA=0.02)
+
+
+
+.tran 10n 30u
+.save all
+
+
+**** end user architecture code
+**.ends
+.GLOBAL GND
+.end
