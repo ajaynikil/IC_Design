@@ -8,6 +8,9 @@ A static CMOS inverter designed in Xschem and verified using transient analysis 
 * **ngspice 42** (SPICE circuit simulation)
 * **Ubuntu 24.04 LTS (WSL2)**
 
+## Schematic Diagram
+![CMOS Inverter Schematic](./cmos-inverter-schematic.png)
+
 ## Circuit Parameters
 * **Supply Voltage ($V_{DD}$):** 1.8 V
 * **Input Stimulus ($V_{in}$):** `PULSE(0 1.8 0 1n 1n 5u 10u)`
